@@ -1,9 +1,12 @@
-# MLOps trên AWS cho Computer Vision (Edge ADAS)
+# MLOps trên AWS cho Computer Vision
 
 **Nguồn tham khảo:**
 
 1. [Architecting MLOps for Computer Vision using AWS SageMaker](https://dev.to/aws-builders/architecting-mlops-for-computer-vision-using-aws-sagemaker-1j6g)
 2. [Mastering MLOps: Architect Scalable Machine Learning Operations on AWS](https://aws.amazon.com/cn/video/watch/0ed9d2d9b05/)
+3. [Tổng hợp workshop hướng dẫn chi tiết thực hành từ cơ bản đến nâng cao](https://docs.google.com/spreadsheets/d/1WAbtT1jKL6cUbkQSz0y_wsjK-lx-S-oJ2XD3AqMo27s/edit?gid=0#gid=0)
+4. [Tài liệu cảu AIO về triển khai hệ thống AI lên AWS](https://drive.google.com/file/d/1TVq8fuR12i3-U7-IitYGs0oRhEEHCCZI/view?usp=sharing)
+5. [Amazon Sagemaker AI MLOps](https://catalog.workshops.aws/mlops-from-idea-to-production/en-US#workshop-content)
 
 ---
 
