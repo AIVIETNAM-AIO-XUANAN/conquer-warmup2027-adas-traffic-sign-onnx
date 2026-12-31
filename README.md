@@ -230,7 +230,7 @@ Hướng dẫn
 | Thành viên             | Mã  | Vai trò | GitHub                                                                |
 | :--------------------- | :-- | :------ | --------------------------------------------------------------------- |
 | **Lê Vũ Xuân An**      | F01 | Leader  | [AIVIETNAM-AIO-XUANAN](github.com/AIVIETNAM-AIO-XUANAN)               |
-| **Nguyễn Võ Quốc Huy** | F02 | Member  | [AIVIETNAM-AIO-DennisDuc](https://github.com/AIVIETNAM-AIO-DennisDuc) |
+| **Võ Nguyễn Việt Đức** | F02 | Member  | [AIVIETNAM-AIO-DennisDuc](https://github.com/AIVIETNAM-AIO-DennisDuc) |
 | **Nguyễn Quốc Huy**    | F03 | Member  | [AIVIETNAM-AIO-quochuy04](https://github.com/AIVIETNAM-AIO-quochuy04) |
 | **Vy Trịnh**           | F04 | Member  | [AIVIETNAM-AIO-VyTrinh](https://github.com/AIVIETNAM-AIO-VyTrinh)     |
 
